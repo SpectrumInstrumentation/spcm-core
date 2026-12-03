@@ -166,18 +166,6 @@
                 </ul>
 
             </li>
-            <li>
-                    <a class="variable" href="#drv_handle">drv_handle</a>
-            </li>
-            <li>
-                    <a class="function" href="#spcm_dwSetParam_i64">spcm_dwSetParam_i64</a>
-            </li>
-            <li>
-                    <a class="function" href="#spcm_dwSetParam_d64">spcm_dwSetParam_d64</a>
-            </li>
-            <li>
-                    <a class="function" href="#spcm_dwDefTransfer_i64">spcm_dwDefTransfer_i64</a>
-            </li>
     </ul>
 
 
@@ -997,95 +985,6 @@
 
 
                             </div>
-                </section>
-                <section id="drv_handle">
-                    <div class="attr variable">
-            <span class="name">drv_handle</span>        =
-<span class="default_value">&lt;class &#39;spcm_core.pyspcm.LP_c_ulong&#39;&gt;</span>
-
-        
-    </div>
-    <a class="headerlink" href="#drv_handle"></a>
-    
-    
-
-                </section>
-                <section id="spcm_dwSetParam_i64">
-                            <input id="spcm_dwSetParam_i64-view-source" class="view-source-toggle-state" type="checkbox" aria-hidden="true" tabindex="-1">
-<div class="attr function">
-            
-        <span class="def">def</span>
-        <span class="name">spcm_dwSetParam_i64</span><span class="signature pdoc-code condensed">(<span class="param"><span class="n">hDrv</span>, </span><span class="param"><span class="n">lReg</span>, </span><span class="param"><span class="n">Val</span></span><span class="return-annotation">):</span></span>
-
-                <label class="view-source-button" for="spcm_dwSetParam_i64-view-source"><span>View Source</span></label>
-
-    </div>
-    <a class="headerlink" href="#spcm_dwSetParam_i64"></a>
-            <div class="pdoc-code codehilite"><pre><span></span><span id="spcm_dwSetParam_i64-270"><a href="#spcm_dwSetParam_i64-270"><span class="linenos">270</span></a>    <span class="k">def</span><span class="w"> </span><span class="nf">spcm_dwSetParam_i64</span><span class="p">(</span><span class="n">hDrv</span><span class="p">,</span> <span class="n">lReg</span><span class="p">,</span> <span class="n">Val</span><span class="p">):</span>
-</span><span id="spcm_dwSetParam_i64-271"><a href="#spcm_dwSetParam_i64-271"><span class="linenos">271</span></a>        <span class="k">try</span><span class="p">:</span>
-</span><span id="spcm_dwSetParam_i64-272"><a href="#spcm_dwSetParam_i64-272"><span class="linenos">272</span></a>            <span class="n">llVal</span> <span class="o">=</span> <span class="n">int64</span><span class="p">(</span><span class="n">Val</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
-</span><span id="spcm_dwSetParam_i64-273"><a href="#spcm_dwSetParam_i64-273"><span class="linenos">273</span></a>        <span class="k">except</span> <span class="ne">AttributeError</span><span class="p">:</span>
-</span><span id="spcm_dwSetParam_i64-274"><a href="#spcm_dwSetParam_i64-274"><span class="linenos">274</span></a>            <span class="n">llVal</span> <span class="o">=</span> <span class="n">int64</span><span class="p">(</span><span class="n">Val</span><span class="p">)</span>
-</span><span id="spcm_dwSetParam_i64-275"><a href="#spcm_dwSetParam_i64-275"><span class="linenos">275</span></a>        <span class="k">return</span> <span class="n">spcm_dwSetParam_i64_</span> <span class="p">(</span><span class="n">hDrv</span><span class="p">,</span> <span class="n">lReg</span><span class="p">,</span> <span class="n">llVal</span><span class="p">)</span>
-</span></pre></div>
-
-
-    
-
-                </section>
-                <section id="spcm_dwSetParam_d64">
-                            <input id="spcm_dwSetParam_d64-view-source" class="view-source-toggle-state" type="checkbox" aria-hidden="true" tabindex="-1">
-<div class="attr function">
-            
-        <span class="def">def</span>
-        <span class="name">spcm_dwSetParam_d64</span><span class="signature pdoc-code condensed">(<span class="param"><span class="n">hDrv</span>, </span><span class="param"><span class="n">lReg</span>, </span><span class="param"><span class="n">Val</span></span><span class="return-annotation">):</span></span>
-
-                <label class="view-source-button" for="spcm_dwSetParam_d64-view-source"><span>View Source</span></label>
-
-    </div>
-    <a class="headerlink" href="#spcm_dwSetParam_d64"></a>
-            <div class="pdoc-code codehilite"><pre><span></span><span id="spcm_dwSetParam_d64-277"><a href="#spcm_dwSetParam_d64-277"><span class="linenos">277</span></a>    <span class="k">def</span><span class="w"> </span><span class="nf">spcm_dwSetParam_d64</span><span class="p">(</span><span class="n">hDrv</span><span class="p">,</span> <span class="n">lReg</span><span class="p">,</span> <span class="n">Val</span><span class="p">):</span>
-</span><span id="spcm_dwSetParam_d64-278"><a href="#spcm_dwSetParam_d64-278"><span class="linenos">278</span></a>        <span class="k">try</span><span class="p">:</span>
-</span><span id="spcm_dwSetParam_d64-279"><a href="#spcm_dwSetParam_d64-279"><span class="linenos">279</span></a>            <span class="n">dVal</span> <span class="o">=</span> <span class="n">double</span><span class="p">(</span><span class="n">Val</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
-</span><span id="spcm_dwSetParam_d64-280"><a href="#spcm_dwSetParam_d64-280"><span class="linenos">280</span></a>        <span class="k">except</span> <span class="ne">AttributeError</span><span class="p">:</span>
-</span><span id="spcm_dwSetParam_d64-281"><a href="#spcm_dwSetParam_d64-281"><span class="linenos">281</span></a>            <span class="n">dVal</span> <span class="o">=</span> <span class="n">double</span><span class="p">(</span><span class="n">Val</span><span class="p">)</span>
-</span><span id="spcm_dwSetParam_d64-282"><a href="#spcm_dwSetParam_d64-282"><span class="linenos">282</span></a>        <span class="k">return</span> <span class="n">spcm_dwSetParam_d64_</span> <span class="p">(</span><span class="n">hDrv</span><span class="p">,</span> <span class="n">lReg</span><span class="p">,</span> <span class="n">dVal</span><span class="p">)</span>
-</span></pre></div>
-
-
-    
-
-                </section>
-                <section id="spcm_dwDefTransfer_i64">
-                            <input id="spcm_dwDefTransfer_i64-view-source" class="view-source-toggle-state" type="checkbox" aria-hidden="true" tabindex="-1">
-<div class="attr function">
-            
-        <span class="def">def</span>
-        <span class="name">spcm_dwDefTransfer_i64</span><span class="signature pdoc-code condensed">(<span class="param"><span class="n">hDrv</span>, </span><span class="param"><span class="n">dwBufferType</span>, </span><span class="param"><span class="n">dwDirection</span>, </span><span class="param"><span class="n">notify</span>, </span><span class="param"><span class="n">pvBuffer</span>, </span><span class="param"><span class="n">offs</span>, </span><span class="param"><span class="n">buf_len</span></span><span class="return-annotation">):</span></span>
-
-                <label class="view-source-button" for="spcm_dwDefTransfer_i64-view-source"><span>View Source</span></label>
-
-    </div>
-    <a class="headerlink" href="#spcm_dwDefTransfer_i64"></a>
-            <div class="pdoc-code codehilite"><pre><span></span><span id="spcm_dwDefTransfer_i64-285"><a href="#spcm_dwDefTransfer_i64-285"><span class="linenos">285</span></a>    <span class="k">def</span><span class="w"> </span><span class="nf">spcm_dwDefTransfer_i64</span><span class="p">(</span><span class="n">hDrv</span><span class="p">,</span> <span class="n">dwBufferType</span><span class="p">,</span> <span class="n">dwDirection</span><span class="p">,</span> <span class="n">notify</span><span class="p">,</span> <span class="n">pvBuffer</span><span class="p">,</span> <span class="n">offs</span><span class="p">,</span> <span class="n">buf_len</span><span class="p">):</span>
-</span><span id="spcm_dwDefTransfer_i64-286"><a href="#spcm_dwDefTransfer_i64-286"><span class="linenos">286</span></a>        <span class="k">try</span><span class="p">:</span>
-</span><span id="spcm_dwDefTransfer_i64-287"><a href="#spcm_dwDefTransfer_i64-287"><span class="linenos">287</span></a>            <span class="n">dwNotify</span> <span class="o">=</span> <span class="n">uint64</span><span class="p">(</span><span class="n">notify</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
-</span><span id="spcm_dwDefTransfer_i64-288"><a href="#spcm_dwDefTransfer_i64-288"><span class="linenos">288</span></a>        <span class="k">except</span> <span class="ne">AttributeError</span><span class="p">:</span>
-</span><span id="spcm_dwDefTransfer_i64-289"><a href="#spcm_dwDefTransfer_i64-289"><span class="linenos">289</span></a>            <span class="n">dwNotify</span> <span class="o">=</span> <span class="n">uint64</span><span class="p">(</span><span class="n">notify</span><span class="p">)</span>
-</span><span id="spcm_dwDefTransfer_i64-290"><a href="#spcm_dwDefTransfer_i64-290"><span class="linenos">290</span></a>        <span class="k">try</span><span class="p">:</span>
-</span><span id="spcm_dwDefTransfer_i64-291"><a href="#spcm_dwDefTransfer_i64-291"><span class="linenos">291</span></a>            <span class="n">qwOffs</span> <span class="o">=</span> <span class="n">uint64</span><span class="p">(</span><span class="n">offs</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
-</span><span id="spcm_dwDefTransfer_i64-292"><a href="#spcm_dwDefTransfer_i64-292"><span class="linenos">292</span></a>        <span class="k">except</span> <span class="ne">AttributeError</span><span class="p">:</span>
-</span><span id="spcm_dwDefTransfer_i64-293"><a href="#spcm_dwDefTransfer_i64-293"><span class="linenos">293</span></a>            <span class="n">qwOffs</span> <span class="o">=</span> <span class="n">uint64</span><span class="p">(</span><span class="n">offs</span><span class="p">)</span>
-</span><span id="spcm_dwDefTransfer_i64-294"><a href="#spcm_dwDefTransfer_i64-294"><span class="linenos">294</span></a>        <span class="k">try</span><span class="p">:</span>
-</span><span id="spcm_dwDefTransfer_i64-295"><a href="#spcm_dwDefTransfer_i64-295"><span class="linenos">295</span></a>            <span class="n">qwBufLen</span> <span class="o">=</span> <span class="n">uint64</span><span class="p">(</span><span class="n">buf_len</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
-</span><span id="spcm_dwDefTransfer_i64-296"><a href="#spcm_dwDefTransfer_i64-296"><span class="linenos">296</span></a>        <span class="k">except</span> <span class="ne">AttributeError</span><span class="p">:</span>
-</span><span id="spcm_dwDefTransfer_i64-297"><a href="#spcm_dwDefTransfer_i64-297"><span class="linenos">297</span></a>            <span class="n">qwBufLen</span> <span class="o">=</span> <span class="n">uint64</span><span class="p">(</span><span class="n">buf_len</span><span class="p">)</span>
-</span><span id="spcm_dwDefTransfer_i64-298"><a href="#spcm_dwDefTransfer_i64-298"><span class="linenos">298</span></a>        <span class="k">return</span> <span class="n">spcm_dwDefTransfer_i64_</span> <span class="p">(</span><span class="n">hDrv</span><span class="p">,</span> <span class="n">dwBufferType</span><span class="p">,</span> <span class="n">dwDirection</span><span class="p">,</span> <span class="n">dwNotify</span><span class="p">,</span> <span class="n">pvBuffer</span><span class="p">,</span> <span class="n">qwOffs</span><span class="p">,</span> <span class="n">qwBufLen</span><span class="p">)</span>
-</span></pre></div>
-
-
-    
-
                 </section>
     </main>
 </body>
