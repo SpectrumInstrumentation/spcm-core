@@ -36,7 +36,7 @@ try:
     version_ptr = create_string_buffer(version_str)
     dwErr = spcm_dwSetParam_ptr(None, SPC_WRITE_TO_LOG, version_ptr, len(version_str))
 except (OSError, NameError) as e:
-    if os.environ.get("SPCM_NODLL") == "True":
-        print("DLL not loading and 'SPCM_NODLL' is set, skipping writing spcm version to log")
+    if os.environ.get("SPCM_NO_DLL"):
+        print("DLL not loading and 'SPCM_NO_DLL' is set, skipping writing spcm version to log")
     else:
         print(e)
